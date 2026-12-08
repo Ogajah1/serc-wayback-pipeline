@@ -3,7 +3,7 @@
 ##  Overview
 This repository contains a specialised data engineering pipeline designed for large-scale econometric research. It automates the collection of **Search Engine Result Counts (SERC)** across multiple languages (Spanish, Catalan, Basque, Galician) to measure corporate privacy transparency prior to GDPR enforcement. SERC is a methodology commonly used to measure online privacy disclosure and transparency in applied econometrics research.
 
-This tool was developed as part of my ongoing PhD research on **Privacy Regulations and Constraint-Induced Innovation**.
+This tool was developed for my research on **privacy regulation and constraint-induced innovation**.
 
 ---
 
